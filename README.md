@@ -79,5 +79,5 @@ A comprehensive weather dashboard built with ReactJS that integrates with Open-M
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Ankit9134/Wheater
+git clone https://github.com/Ankit9134/wheaterdashboard
 cd weather-dashboard
